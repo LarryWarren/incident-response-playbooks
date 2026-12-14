@@ -9,6 +9,7 @@ Practical incident response playbooks structured on the NIST SP 800-61 lifecycle
 | [Ransomware](playbooks/ransomware.md) | T1486, T1490, T1070.001 |
 | [Business email compromise](playbooks/business_email_compromise.md) | T1566, T1078, T1114.003, T1534 |
 | [Phishing](playbooks/phishing.md) | T1566.001, T1566.002, T1204, T1078 |
+| [Insider threat](playbooks/insider_threat.md) | T1078, T1567, T1052, T1485 |
 
 ## How to use
 
